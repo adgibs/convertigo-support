@@ -1,6 +1,6 @@
-# Convertify Support
+# Convertigo Support
 
-Welcome to the support page for **Convertify** - the fast, beautiful engineering unit converter for iOS.
+Welcome to the support page for **Convertigo** - the fast, beautiful engineering unit converter for iOS.
 
 ## Frequently Asked Questions
 
@@ -26,16 +26,16 @@ Tap the branch icon (⎇) in the result bar to open Multi-Convert view, which sh
 Yes! The keyboard supports scientific notation. Enter values like `1.5e+6` or `3.2e-8`.
 
 ### Does the app require internet?
-No. Convertify works completely offline. All conversions are calculated on your device.
+No. Convertigo works completely offline. All conversions are calculated on your device.
 
 ### Is my data private?
-Yes. Convertify does not collect, store, or transmit any personal data. All your favorites, history, and custom conversions are stored locally on your device only. See our [Privacy Policy](https://adgibs.github.io/convertify-privacy/) for details.
+Yes. Convertigo does not collect, store, or transmit any personal data. All your favorites, history, and custom conversions are stored locally on your device only. See our [Privacy Policy](https://adgibs.github.io/Convertigo-privacy/) for details.
 
 ## Contact Support
 
 If you have questions, feedback, or need help, please contact us:
 
-📧 **Email:** convertify.conversion.app@gmail.com
+📧 **Email:** Convertigo.conversion.app@gmail.com
 
 ## Report a Bug
 
@@ -46,8 +46,8 @@ Found a bug? Please email us with:
 
 ## Feature Requests
 
-We'd love to hear your ideas! Email us at convertify.conversion.app@gmail.com with your suggestions.
+We'd love to hear your ideas! Email us at Convertigo.conversion.app@gmail.com with your suggestions.
 
 ---
 
-**Convertify** © 2026 Andrew G. All rights reserved.
+**Convertigo** © 2026 Andrew G. All rights reserved.
